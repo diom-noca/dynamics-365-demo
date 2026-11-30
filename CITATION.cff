@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: "Show a sample Dynamics 365 account list"
+message: "If you cite this demo, please use the metadata below."
+type: software
+authors:
+  - name: Noca
+    website: "https://noca.ai/"
+repository-code: "https://github.com/diom-noca/dynamics-365-demo"
+url: "https://noca.ai/integrations/microsoft-dynamics-365/"
+license: MIT
+version: 0.1.0
+date-released: 2026-11-29

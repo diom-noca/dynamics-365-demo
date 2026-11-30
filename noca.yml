@@ -1,0 +1,50 @@
+repo: dynamics-365-demo
+title: Show a sample Dynamics 365 account list
+github: https://github.com/diom-noca/dynamics-365-demo
+pages: https://diom-noca.github.io/dynamics-365-demo/
+one_liner: A prompt builds a public page with three fictional Dynamics 365 accounts, and a download when a status changes.
+product: Microsoft Dynamics 365 Integration
+product_url: https://noca.ai/integrations/microsoft-dynamics-365/
+demo_url:
+signup_url: https://app.noca.ai/signup
+signup_utm: utm_source=github&utm_medium=referral&utm_campaign=dynamics-365-demo
+pages_signup_utm: utm_source=github_pages&utm_medium=referral&utm_campaign=dynamics-365-demo
+sample_href:
+topics:
+  - dynamics-365
+  - crm
+  - integration
+  - no-code
+  - workflow-automation
+related:
+  products:
+    - name: Microsoft Dynamics 365 Integration
+      url: https://noca.ai/integrations/microsoft-dynamics-365/
+    - name: Dynamics 365 MCP Server
+      url: https://noca.ai/mcp/dynamics-365/
+    - name: Integration Platform
+      url: https://noca.ai/integration-automation/
+    - name: Noca Flows (Prompt to Flow)
+      url: https://noca.ai/prompt-to-flow/
+  solution:
+    name: Customer onboarding automation
+    url: https://noca.ai/solutions/customer-onboarding/
+  customer:
+    name: HaShomer HaChadash
+    url: https://noca.ai/customers/hashomer-hachadash/
+  comparison:
+    name: Noca vs Zapier
+    url: https://noca.ai/compare/noca-vs-zapier/
+faqs:
+  - q: Where is the live demo?
+    a: A public view URL is added here after the account page is published in Noca. Until then, the prompt in demo/prompt.md is the demo.
+  - q: Does this demo connect to a live Dynamics 365 account?
+    a: No. It uses three fictional accounts so the demo does not need a paid Dynamics 365 sandbox. Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC are not real customers.
+  - q: What should happen when a status changes?
+    a: The page should download an updated account record. A dialog with only Done is not enough for this demo.
+  - q: Can I run Dynamics 365 actions from Claude or ChatGPT?
+    a: Yes, through the Noca MCP Server Dynamics 365 tools, once a real connection exists. Do not paste a workspace URL or a Dynamics 365 token into this repo.
+  - q: Why is there no Dynamics 365 API script?
+    a: A local script would not show the Noca Dynamics 365 integration. The published page is the demo. A live account can replace the sample accounts later.
+  - q: How is this different from the Salesforce demo?
+    a: The Salesforce demo shows opportunities and stages. This demo shows Dynamics 365 accounts and statuses, using fictional data.

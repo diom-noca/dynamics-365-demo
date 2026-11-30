@@ -1,0 +1,7 @@
+# Show a sample Dynamics 365 account list
+
+A prompt builds a public page with three fictional Dynamics 365 accounts, and a download when a status changes.
+
+Product: https://noca.ai/integrations/microsoft-dynamics-365/
+Source: https://github.com/diom-noca/dynamics-365-demo
+Organization: https://noca.ai/llms.txt
