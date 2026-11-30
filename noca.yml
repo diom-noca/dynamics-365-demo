@@ -1,5 +1,5 @@
 repo: dynamics-365-demo
-title: Show a sample Dynamics 365 account list
+title: Dynamics 365: update an account status and download the record
 github: https://github.com/diom-noca/dynamics-365-demo
 pages: https://diom-noca.github.io/dynamics-365-demo/
 one_liner: A prompt builds a public page with three fictional Dynamics 365 accounts, and a download when a status changes.

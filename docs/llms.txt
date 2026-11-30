@@ -1,4 +1,4 @@
-# Show a sample Dynamics 365 account list
+# Dynamics 365: update an account status and download the record
 
 A prompt builds a public page with three fictional Dynamics 365 accounts, and a download when a status changes.
 

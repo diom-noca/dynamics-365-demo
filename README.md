@@ -1,4 +1,4 @@
-# Show a sample Dynamics 365 account list
+# Dynamics 365: update an account status and download the record
 
 The [Microsoft Dynamics 365 Integration](https://noca.ai/integrations/microsoft-dynamics-365/) connects Noca to Dynamics 365 records and workflows. This demo is a public page with a fictional account list. The same connection can be used from Claude or ChatGPT through the [Dynamics 365 MCP Server](https://noca.ai/mcp/dynamics-365/).
 
